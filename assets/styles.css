@@ -424,6 +424,26 @@ h1 .subtitle {
   font: 0.82rem/1.45 var(--mono);
 }
 
+.citation-card { min-inline-size: 0; }
+
+.citation-code {
+  margin: 0;
+  padding: clamp(0.85rem, 2vw, 1.5rem);
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: var(--background);
+  color: #ded7ee;
+  font: 0.95rem/1.65 var(--mono);
+  white-space: pre;
+  scrollbar-color: #806b9c #191423;
+}
+
+.citation-code:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
 .site-footer {
   min-height: 5.4rem;
   margin-top: clamp(4rem, 9vh, 7rem);
